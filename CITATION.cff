@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Formal Lean 4 Distance Upper-Bound Proofs for QuEra Lifted Product [[1020, 136]], QuEra Magic Tricycle [[480, 15]] and NeST structured_mitten [[840, 168]] Codes"
+message: "If you use these formal proofs, please cite this repository."
+type: software
+authors:
+  - family-names: Ravipati
+    given-names: Ajay Kumar
+    affiliation: RKR NETWORKS LLP
+license: MIT
+version: 1.0.0
+date-released: 2026-12-25
